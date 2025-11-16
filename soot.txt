@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The new PlayStation 5 is here! Discover the latest in gaming technology.">
+  <title>PlayStation 5 - The Next Generation Console</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header Section -->
+  <header>
+    <div class="container">
+      <h1>PlayStation 5</h1>
+      <nav>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#buy">Buy Now</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Banner Section -->
+  <section class="banner">
+    <div class="container">
+      <h2>Unleash the Power of Next-Gen Gaming</h2>
+      <p>The future of gaming is now! PlayStation 5 offers groundbreaking performance, stunning visuals, and an all-new experience.</p>
+      <a href="#buy" class="btn-primary">Buy Now</a>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="features">
+    <div class="container">
+      <h2>Key Features</h2>
+      <div class="feature-item">
+        <img src="https://via.placeholder.com/150" alt="Powerful Graphics">
+        <h3>Stunning Graphics</h3>
+        <p>Experience lightning-fast load times and 4K graphics with ray tracing technology.</p>
+      </div>
+      <div class="feature-item">
+        <img src="https://via.placeholder.com/150" alt="Ultra-Fast SSD">
+        <h3>Ultra-Fast SSD</h3>
+        <p>Load your games in a flash with the lightning-fast Solid-State Drive for near-instant load times.</p>
+      </div>
+      <div class="feature-item">
+        <img src="https://via.placeholder.com/150" alt="DualSense Controller">
+        <h3>DualSense Controller</h3>
+        <p>Feel the action like never before with adaptive triggers and haptic feedback.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call-to-Action Section -->
+  <section id="buy" class="cta">
+    <div class="container">
+      <h2>Get Your PlayStation 5 Today!</h2>
+      <a href="https://www.playstation.com/en-us/ps5/" target="_blank" class="btn-primary">Order Now</a>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="reviews">
+    <div class="container">
+      <h2>What Gamers Are Saying</h2>
+      <div class="review-item">
+        <p>"The PS5 is a game-changer! The load times are insanely fast, and the graphics are beautiful!" - <strong>Gamer X</strong></p>
+      </div>
+      <div class="review-item">
+        <p>"Absolutely love the new DualSense controller. It makes everything feel so immersive." - <strong>Gamer Y</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fo

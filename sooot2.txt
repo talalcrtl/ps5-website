@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+header {
+  background-color: #0A1E3F;
+  color: white;
+  padding: 20px 0;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  text-align: center;
+  margin-top: 10px;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.banner {
+  background-image: url('https://via.placeholder.com/1600x800');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 100px 0;
+}
+
+.banner h2 {
+  font-size: 3rem;
+}
+
+.banner p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+.btn-primary {
+  background-color: #1E2B42;
+  color: white;
+  padding: 15px 25px;
+  text-decoration: none;
+  font-size: 1rem;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.btn-primary:hover {
+  background-color: #FF5A5F;
+}
+
+.features {
+  background-color: #fff;
+  padding: 50px 0;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.feature-item {
+  display: inline-block;
+  margin: 20px;
+  width: 30%;
+  text-align: center;
+}
+
+.feature-item img {
+  width: 150px;
+  height: 150px;
+  margin-bottom: 10px;
+}
+
+.cta {
+  background-color: #0A1E3F;
+  color: white;
+  padding: 50px 0;
+  text-align: center;
+}
+
+.reviews {
+  background-color: #fff;
+  padding: 50px 0;
+  text-align: center;
+}
+
+.review-item {
+  margin: 20px 0;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
